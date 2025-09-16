@@ -1,0 +1,21 @@
+[package]
+name = "proxy6_bot"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+teloxide = { version = "0.17", default-features = false, features = ["macros", "ctrlc_handler", "rustls", "throttle"] }
+tokio    = { version = "1", features = ["rt-multi-thread", "macros"] }
+anyhow   = "1"
+tracing  = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+dotenvy  = "0.15"
+serde    = { version = "1", features = ["derive"] }
+sqlx = { version = "0.8", features = ["runtime-tokio", "sqlite", "macros"]  }
+reqwest = { version = "0.11", features = ["json"] }
+serde_json = "1"
+serde_with = "3"
+thiserror = "2.0.16"
+url = "2.5.7"
+chrono = { version = "0.4", default-features = false, features = ["alloc"] }
+wiremock = "0.6.5"
